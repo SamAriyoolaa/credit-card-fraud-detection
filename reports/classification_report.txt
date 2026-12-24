@@ -1,0 +1,60 @@
+== Logistic Regression (class weights) (threshold 0.9765) ==
+              precision    recall  f1-score   support
+
+  legitimate      1.000     0.999     0.999     56651
+       fraud      0.560     0.789     0.655        95
+
+    accuracy                          0.999     56746
+   macro avg      0.780     0.894     0.827     56746
+weighted avg      0.999     0.999     0.999     56746
+
+== Logistic Regression (SMOTE) (threshold 0.5176) ==
+              precision    recall  f1-score   support
+
+  legitimate      1.000     0.999     1.000     56651
+       fraud      0.682     0.789     0.732        95
+
+    accuracy                          0.999     56746
+   macro avg      0.841     0.894     0.866     56746
+weighted avg      0.999     0.999     0.999     56746
+
+== Random Forest (class weights) (threshold 0.0950) ==
+              precision    recall  f1-score   support
+
+  legitimate      1.000     1.000     1.000     56651
+       fraud      0.815     0.789     0.802        95
+
+    accuracy                          0.999     56746
+   macro avg      0.907     0.895     0.901     56746
+weighted avg      0.999     0.999     0.999     56746
+
+== XGBoost (class weights) (threshold 0.2966) ==
+              precision    recall  f1-score   support
+
+  legitimate      1.000     1.000     1.000     56651
+       fraud      0.743     0.821     0.780        95
+
+    accuracy                          0.999     56746
+   macro avg      0.871     0.910     0.890     56746
+weighted avg      0.999     0.999     0.999     56746
+
+== XGBoost (SMOTE) (threshold 0.6147) ==
+              precision    recall  f1-score   support
+
+  legitimate      1.000     1.000     1.000     56651
+       fraud      0.912     0.768     0.834        95
+
+    accuracy                          0.999     56746
+   macro avg      0.956     0.884     0.917     56746
+weighted avg      0.999     0.999     0.999     56746
+
+== Isolation Forest (unsupervised) (threshold 0.3764) ==
+              precision    recall  f1-score   support
+
+  legitimate      0.999     0.996     0.998     56651
+       fraud      0.187     0.558     0.280        95
+
+    accuracy                          0.995     56746
+   macro avg      0.593     0.777     0.639     56746
+weighted avg      0.998     0.995     0.996     56746
+

@@ -1,0 +1,37 @@
+{
+  "Logistic Regression (class weights)": {
+    "model__C": 1.0,
+    "model__l1_ratio": 1.0
+  },
+  "Logistic Regression (SMOTE)": {
+    "model__C": 0.001,
+    "model__l1_ratio": 0.0
+  },
+  "Random Forest (class weights)": {
+    "model__max_depth": null,
+    "model__max_features": 0.3,
+    "model__min_samples_leaf": 2
+  },
+  "XGBoost (class weights)": {
+    "model__colsample_bytree": 0.9849549260809971,
+    "model__learning_rate": 0.1359792484318226,
+    "model__max_depth": 3,
+    "model__min_child_weight": 5,
+    "model__n_estimators": 360,
+    "model__reg_lambda": 1.5359756451337139,
+    "model__subsample": 0.8099025726528951
+  },
+  "XGBoost (SMOTE)": {
+    "model__colsample_bytree": 0.5232252063599989,
+    "model__learning_rate": 0.0810167556265935,
+    "model__max_depth": 6,
+    "model__min_child_weight": 9,
+    "model__n_estimators": 366,
+    "model__reg_lambda": 0.525074911563238,
+    "model__subsample": 0.9768807022739411
+  },
+  "Isolation Forest (unsupervised)": {
+    "model__max_features": 0.5,
+    "model__max_samples": 0.1
+  }
+}
